@@ -1,0 +1,14 @@
+/Users/matthewgibson/Projects/CsharpProjects/BrassClass/BrassClass/bin/Debug/net9.0/BrassClass
+/Users/matthewgibson/Projects/CsharpProjects/BrassClass/BrassClass/bin/Debug/net9.0/BrassClass.deps.json
+/Users/matthewgibson/Projects/CsharpProjects/BrassClass/BrassClass/bin/Debug/net9.0/BrassClass.runtimeconfig.json
+/Users/matthewgibson/Projects/CsharpProjects/BrassClass/BrassClass/bin/Debug/net9.0/BrassClass.dll
+/Users/matthewgibson/Projects/CsharpProjects/BrassClass/BrassClass/bin/Debug/net9.0/BrassClass.pdb
+/Users/matthewgibson/Projects/CsharpProjects/BrassClass/BrassClass/obj/Debug/net9.0/BrassClass.GeneratedMSBuildEditorConfig.editorconfig
+/Users/matthewgibson/Projects/CsharpProjects/BrassClass/BrassClass/obj/Debug/net9.0/BrassClass.AssemblyInfoInputs.cache
+/Users/matthewgibson/Projects/CsharpProjects/BrassClass/BrassClass/obj/Debug/net9.0/BrassClass.AssemblyInfo.cs
+/Users/matthewgibson/Projects/CsharpProjects/BrassClass/BrassClass/obj/Debug/net9.0/BrassClass.csproj.CoreCompileInputs.cache
+/Users/matthewgibson/Projects/CsharpProjects/BrassClass/BrassClass/obj/Debug/net9.0/BrassClass.dll
+/Users/matthewgibson/Projects/CsharpProjects/BrassClass/BrassClass/obj/Debug/net9.0/refint/BrassClass.dll
+/Users/matthewgibson/Projects/CsharpProjects/BrassClass/BrassClass/obj/Debug/net9.0/BrassClass.pdb
+/Users/matthewgibson/Projects/CsharpProjects/BrassClass/BrassClass/obj/Debug/net9.0/BrassClass.genruntimeconfig.cache
+/Users/matthewgibson/Projects/CsharpProjects/BrassClass/BrassClass/obj/Debug/net9.0/ref/BrassClass.dll
